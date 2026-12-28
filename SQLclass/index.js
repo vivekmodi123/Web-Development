@@ -15,8 +15,8 @@ app.set("views", path.join(__dirname, "/views"));
 const connection = mysql.createConnection({
   host: "localhost",
   user: "root",
-  database: "delta_app",
-  password: "peB865%132B&",
+  database: "",
+  password: "",
 });
 
 // try {
