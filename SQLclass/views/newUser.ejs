@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>New User</title>
+  </head>
+  <body>
+    <h2>Join the group</h2>
+    <form method="post" action="/user/<%=userID%>">
+      <label for="usrnm">Username:</label>
+      <input type="text" id="usrnm" placeholder="enter username" name="usr" />
+      <br /><br />
+      <label for="pwd">Password:</label>
+      <input type="password" id="pwd" placeholder="enter password" name="pwd" />
+      <br /><br />
+      <label for="email">Email:</label>
+      <input type="text" id="email" placeholder="enter email" name="email" />
+      <button>Submit</button>
+    </form>
+  </body>
+</html>

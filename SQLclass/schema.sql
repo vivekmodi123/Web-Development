@@ -1,0 +1,12 @@
+-- CREATE TABLE user(
+--     id VARCHAR(50) PRIMARY KEY,
+--     username VARCHAR(50) UNIQUE,
+--     email VARCHAR(50) UNIQUE NOT NULL,
+--     password VARCHAR(50) NOT NULL
+-- )
+-- SHOW TABLES;
+
+-- INSERT INTO user
+-- (id,username,email,password)
+-- VALUES
+-- ("765","jhk@876","qwe@gmail.com","4895urmv");

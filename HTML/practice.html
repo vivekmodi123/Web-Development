@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>practicequestions</title>
+</head>
+<body>
+    <form action="/server">
+        <h1>Registration Form</h1>
+        <input type="text" placeholder="First Name ">
+        <input type="text" placeholder="Last Name ">
+        <br>
+        <label>Please select your gender:</label>
+        <select id="gender" name="gender">
+            <option >Select </option>
+            <option value="male"> Male</option>
+            <option value="female"> Female</option>
+            <option value="others">others</option>
+        </select>
+        <br>
+        Do you agree to all terms of service?
+        <input type="checkbox" id="choice" value="yes">
+        <label for="choice" >Yes,I agree.</label>
+        <br>
+        <button type="submit">Register</button>
+    </form>
+    <hr>
+
+    <table border="black">
+        <caption>Student Information</caption>
+        <tr>
+            <th rowspan="6">Info</th>
+            <th rowspan="2">Name</th>
+            <th colspan="2">Address</th>
+        </tr>
+        <tr>
+            <th>City</th>
+            <th>House</th>
+        </tr>
+        <tr>
+            <td>A</td>
+            <td>Delhi</td>
+            <td>1</td>
+        </tr>
+        <tr>
+            <td>B</td>
+            <td>Mumbai</td>
+            <td>2</td>
+        </tr>
+        <tr>
+            <td>C</td>
+            <td>Kolkata</td>
+            <td>3</td>
+        </tr>
+        <tr>
+            <td>D</td>
+            <td>Pune</td>
+            <td>4</td>
+        </tr>
+    </table>
+    <hr>
+
+    <div>
+        <form action="abcd.dat">
+        <label for="name" >Name:</label>
+        <input type="text" id="name" name="name">
+        <br>
+        <label>Sex:</label>
+        <input type="radio" id="M" name="sex" value="M">
+        <label for="M" >Male</label>
+        <input type="radio" id="M" name="sex" value="F">
+        <label for="F" >Female</label>
+        <br>
+        <label for="country" >Country:</label>
+        <select id="country" name="country">
+            <option value="no">select an option</option>
+            <option value="in">India</option>
+            <option value="us">US</option>
+            <option value="uk">UK</option>
+            <option value="ch">China</option>
+        </select> 
+        <br>
+        <label for="msg" >Message:</label>
+        <br>
+        <textarea id="msg" placeholder="enter message"></textarea>
+        <br>
+        <input id="subs" type="checkbox" name="subs">
+        <label for="subs" >Subscribe?</label>
+        <br>
+        <button type="submit">Submit</button>
+        </form>
+    </div>
+    <hr>
+
+    <form action="/server">
+        <div>
+        <h1>Feedback Form</h1>
+        <label for="name" >Name:</label>
+        <input id="name" name="name" placeholder="Write your name">
+        </div>
+        <br>
+        <div>
+        <label for="email" >Email:</label>
+        <input type="email" id="email" name="email" placeholder="Write your email">
+        </div>
+        <br>
+        <div>
+        <label for="msgg" >Message:</label>
+        <br>
+        <textarea id="msgg" placeholder="enter message" name="msgg"></textarea>
+        </div>
+        <br>
+        <div>
+        <label>Rate us out of 5:</label>
+        <br>
+        <input type="radio" name="rate" value="1" id="1">
+        <label for="1" >1</label>
+        <br>
+        <input type="radio" name="rate" value="2" id="2">
+        <label for="2" >2</label>
+        <br>
+        <input type="radio" name="rate" value="3" id="3">
+        <label for="3" >3</label>
+        <br>
+        <input type="radio" name="rate" value="4" id="4">
+        <label for="4" >4</label>
+        <br>
+        <input type="radio" name="rate" value="5" id="5">
+        <label for="5" >5</label>
+        </div>
+        <br>
+        <br>
+        <button type="submit">Send your message!</button>
+
+    </form>
+
+   
+</body>
+</html>

@@ -1,0 +1,142 @@
+body{
+    font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;
+    font-size:14px;
+    margin-top:0;
+    width:996px;
+}
+
+
+
+.outer-nav{
+     background-color: rgba(0,0,0,0.05);
+     width:100%;
+    margin-top:0;
+    margin-left: 0;
+    margin-right:0;
+    padding-left:120.333px ;
+     
+
+}
+
+div .nav{
+    display:flex;
+    height:44px;
+    width:996px;
+    justify-content:space-between;
+    align-items:center;
+    margin-top:0px;
+    /* background-color: rgba(0,0,0,0.05); */
+    margin:0 -8px;
+    padding: 0 22px 0;
+    
+}
+
+div .nav span{
+    font-size:12px;
+     color:rgba(0, 0, 0, .8);
+}
+    
+i{
+    font-size:18px;
+    padding-bottom:4px;
+}
+
+#bag{
+     font-size:20px;
+     color:rgba(0, 0, 0, .8);
+}
+
+#glass{
+    font-size:16px;
+     color:rgba(0, 0, 0, .8);
+     padding-top :8px;
+}
+.info-ribbon{
+    height: 74px;
+    box-sizing:border-box;
+    padding:14px 0 16px;
+    /* margin:10px 0 16px 0; */
+}
+.info-ribbon-content{
+    text-align: center;
+    display: flex;
+    justify-content: space-evenly;
+    letter-spacing:0.5px;
+    line-height:14px;
+    
+}
+
+
+
+#arrows{
+    font-size:14px;
+    color:rgba(0, 0, 0, .8);
+    background-color: white;
+    padding-top:18px;
+}
+
+
+.info-ribbon a{
+    text-decoration: none;
+    color:#06c;
+    padding-top:0px;
+}
+
+ #shop-header {
+   /* line-height:80px; */
+   font-size:80px;
+   font-weight: 600;
+   color:rgba(0, 0, 0, 0.88);
+   line-height: 1.05;
+   padding:80px 0 64px 0 ;
+   margin:0 94.615px;
+   letter-spacing: -0.15rem;
+   /* font-family: ; */
+   /* font-family:; */
+   display:inline-block;
+    
+}
+
+.header{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content: space-around;
+    background-color:rgba(128,128,128,0.09);
+    color:#06c;
+    font-size:large;
+    position:relative;
+    margin-left:-200px;
+    width:996px;
+}
+
+.header div {
+    align-self:center;
+    font-size:28px;
+    /* line-height: 12px; */
+    position:relative;
+    margin-right:-150px;
+    text-align: end;
+    letter-spacing:1.1;
+    color:black;
+    font-weight: 600;
+    
+}
+
+.header-in a{
+    text-decoration: none;
+    text-align: end;
+    font-size:14px;
+    color:#06c;
+    opacity:0.8 ;
+    margin-right:200px;
+}
+
+.header-in a span{
+      font-size:14px;
+      padding-top:14px;
+}
+
+
+
+
+

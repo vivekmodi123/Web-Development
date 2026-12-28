@@ -1,0 +1,63 @@
+/* div{
+    background-color:pink;
+    height:200px;
+    width:400px;
+}
+
+ul{
+    background-color:blue;
+   
+}
+
+li{
+    background-color:greenyellow;
+
+} */
+
+/* simon says game */
+
+body{
+    text-align: center;
+}
+
+.btn-container{
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    /* align-items: center; */
+}
+
+.btn{
+    height: 200px;
+    width: 200px;
+    border-radius: 20%;
+    border:10px solid black;
+    margin: 1rem;
+}
+
+.red{
+    background-color: red;
+}
+
+.green{
+    background-color: green;
+}
+
+
+.yellow{
+    background-color: yellow;
+}
+
+
+.blue{
+    background-color: blue;
+}
+
+.flash{
+    background-color: white;
+}
+
+.userFlash{
+    background-color: black;
+}
+

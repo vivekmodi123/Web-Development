@@ -1,0 +1,206 @@
+/* .outer { */
+/* display: flex; */
+/* justify-content: flex-end;
+  align-content: space-between;
+  height: 800px;
+  width: 1000px;
+} */
+
+/* .inner {
+  height: 250px;
+  width: 350px;
+  flex: 1 1 auto;
+} */
+
+/* #one {
+  background-color: red; */
+/* height: 300px; */
+/* flex: 3 6 auto; */
+/* width: 490px; */
+/* flex-grow: 2; */
+/* } */
+
+/* #two {
+  background-color: orange;
+  flex: 1 1 auto;
+}
+
+#three {
+  background-color: blue; */
+/* height: 200px; */
+/* flex: 2 2 auto;
+}
+
+#four {
+  background-color: green;
+  flex: 1 2 auto;
+}
+
+#five {
+  background-color: pink;
+  flex: 1 2 auto;
+}
+
+#six {
+  background-color: violet; */
+/* height: 250px; */
+/* flex: 1 2 auto; */
+/* }  */
+
+/* ---------Using Position properties-------- */
+/* .outer {
+  display: inline-block;
+  height: 500px;
+} */
+
+/* #one {
+  background-color: green;
+  height: 100px;
+  width: 100px;
+  left: 10px;
+
+  position: static;
+  top: 10px;
+}
+
+#two {
+  background-color: pink;
+  height: 100px;
+  width: 100px;
+  left: 120px;
+
+  position: relative;
+  top: 10px;
+}
+
+#three {
+  background-color: aqua;
+  height: 100px;
+  width: 100px;
+  left: 230px;
+
+  position: absolute;
+  top: 10px;
+}
+
+#four {
+  background-color: blue;
+  height: 100px;
+  width: 100px;
+  left: 340px;
+
+  position: fixed;
+  top: 10px;
+}
+
+#five {
+  background-color: red;
+  height: 100px;
+  width: 100px;
+  left: 450px;
+
+  position: sticky;
+  top: 10px;
+} */
+
+/* div {
+  height: 100px;
+  width: 100px;
+  background-color: red;
+  text-align: center;
+  border: 2px solid black;
+  margin: 20px;
+  display: inline-block;
+  color: red;
+}
+
+#static {
+  background-color: blue;
+  position: static;
+  left: 100px;
+  top: 100px;
+}
+
+#relative {
+  background-color: blue;
+  position: relative;
+  left: 100px;
+  top: 100px;
+}
+
+#absolute {
+  background-color: blue;
+  position: absolute;
+  left: 100px;
+  top: 100px;
+}
+
+#fixed {
+  background-color: blue;
+  position: fixed;
+  left: 100px;
+  top: 100px;
+}
+
+#sticky {
+  background-color: blue;
+  position: sticky;
+  left: 100px;
+  top: 100px;
+} */
+
+/* ----------Using Grid------------- */
+/* .outer {
+  background-color: aqua;
+  border: 2px solid black;
+  display: inline-grid;
+  width: 600px;
+  height: 300px;
+  padding: 2px;
+  /* grid-template-rows: 50px 50px 50px 50px 50px 50px;
+  grid-template-columns: auto auto auto; */
+/* grid-template-rows: repeat(4, 2fr);
+  row-gap: 10px;
+  column-gap: 10px;
+  grid-template-columns: repeat(4, 2fr);
+  text-align: center; */
+/* justify-items: center;
+  align-items: center; */
+/* place-items: start; */
+/* } */
+
+/* .inner {
+  /* width: 50px;
+  height: 50px; */
+/* background-color: green;
+  border: 2px solid red;
+} */
+
+/* .one { */
+/* grid-column-start: 1;
+  grid-column-end: 3; */
+/* grid-column: 3 / 4; */
+/* grid-column: 3 / span 1; */
+/* } */
+
+/* ----------Using Animation----------- */
+
+.box {
+  background-color: aqua;
+  width: 150px;
+  height: 150px;
+
+  animation: fontChange 2s ease-in 1s infinite normal;
+}
+.box {
+  @keyframes fontChange {
+    from {
+      font-size: 50px;
+      color: red;
+    }
+    to {
+      font-size: 16px;
+      color: green;
+    }
+  }
+}

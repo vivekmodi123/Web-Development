@@ -1,0 +1,80 @@
+
+h1,h3{
+ 
+  color: #b92b27;
+
+}
+
+#login {
+    color:green;
+    background-color: white;
+}
+
+#signup {
+    color:blue;
+    background-color: white;
+
+}
+
+.hem {
+    background-color: yellow;
+}
+
+ p a{
+    color:purple;
+    background-color: yellow;
+}
+
+p + h3 {
+    text-decoration: underline;
+} 
+
+.ans {
+    background-color:blue;
+    color:white;
+}
+
+div > input {
+    background-color: lightgreen;
+}
+
+input[type="text"] {
+    color:blue;
+}
+
+input[type="password"] {
+    color:brown;
+}
+
+/* div[id="myId"] {
+    color:green;
+} */
+           /* or */
+
+ #myId p {
+    color:green;
+} 
+
+button:active {
+    background-color: black;
+    color: white;
+
+}
+
+h3:hover {
+   text-decoration:none;
+}
+
+/* p:active {
+    color:darkseagreen;
+} */
+
+input[type="radio"]:checked+label{
+    color:red;
+    background-color: white;
+}
+
+input[type="checkbox"]:checked+label{
+    color:red;
+    background-color: white;
+}
