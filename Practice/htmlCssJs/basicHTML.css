@@ -16,3 +16,11 @@ div:hover {
   /* margin-top: 400px; */
   background-color: pink;
 }
+
+ul {
+  display: flex;
+  justify-content: space-evenly;
+}
+li {
+  display: inline;
+}

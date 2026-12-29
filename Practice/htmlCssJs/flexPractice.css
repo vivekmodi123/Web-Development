@@ -157,50 +157,317 @@
   width: 600px;
   height: 300px;
   padding: 2px;
-  /* grid-template-rows: 50px 50px 50px 50px 50px 50px;
-  grid-template-columns: auto auto auto; */
-/* grid-template-rows: repeat(4, 2fr);
+  grid-template-rows: 50px 50px 50px 50px 50px 50px;
+  grid-template-columns: auto auto auto;
+  grid-template-rows: repeat(4, 2fr);
   row-gap: 10px;
   column-gap: 10px;
   grid-template-columns: repeat(4, 2fr);
-  text-align: center; */
-/* justify-items: center;
-  align-items: center; */
-/* place-items: start; */
-/* } */
+  text-align: center;
+  justify-items: center;
+  align-items: center;
+  place-items: start;
+}
 
-/* .inner {
-  /* width: 50px;
-  height: 50px; */
-/* background-color: green;
+.inner {
+  width: 50px;
+  height: 50px;
+  background-color: green;
   border: 2px solid red;
-} */
+}
 
-/* .one { */
-/* grid-column-start: 1;
-  grid-column-end: 3; */
-/* grid-column: 3 / 4; */
-/* grid-column: 3 / span 1; */
-/* } */
+.one {
+  grid-column-start: 1;
+  grid-column-end: 3;
+  grid-column: 3 / 4;
+  grid-column: 3 / span 1;
+} */
 
 /* ----------Using Animation----------- */
 
-.box {
+/* .box {
   background-color: aqua;
   width: 150px;
   height: 150px;
 
-  animation: fontChange 2s ease-in 1s infinite normal;
-}
-.box {
-  @keyframes fontChange {
-    from {
-      font-size: 50px;
-      color: red;
-    }
-    to {
-      font-size: 16px;
-      color: green;
-    }
+  animation: fontChange 2s ease-in-out 2s infinite alternate-reverse;
+} */
+
+/* @keyframes fontChange {
+  from {
+    font-size: 10px;
+    color: black;
+    background-color: blue;
   }
+  to {
+    width: 200px;
+    height: 200px;
+    font-size: 16px;
+    color: black;
+    background-color: blueviolet;
+  }
+} */
+
+/* .outer {
+  display: flex;
+  width: 800px;
+  height: 200px;
+  animation: bcolorChange 5s ease-in 0.5s infinite normal;
+}
+
+.outer div {
+  width: 200px;
+  height: 200px;
+  border: 2px dashed black;
+  text-align: center;
+}
+@keyframes bcolorChange {
+  0% {
+    background-color: red;
+  }
+  50% {
+    background-color: yellow;
+  }
+  100% {
+    background-color: aqua;
+  }
+} */
+
+/* -----------media queries------------ */
+
+/* .outer {
+  display: grid;
+  width: 800px;
+  height: 200px;
+  grid-template-rows: 200px;
+  grid-template-columns: 200px 200px 200px 200px;
+}
+.outer div {
+  border: 2px solid black;
+  background-color: aquamarine;
+}
+
+@media (max-width: 810px) {
+  .outer {
+    grid-template-rows: 200px 200px;
+    grid-template-columns: 200px 200px 200px;
+  }
+}
+
+@media (max-width: 610px) {
+  .outer {
+    grid-template-rows: 200px 200px;
+    grid-template-columns: 200px 200px;
+  }
+}
+
+@media (max-width: 410px) {
+  .outer {
+    grid-template-rows: 200px 200px 200px;
+    grid-template-columns: 200px;
+  }
+} */
+
+/* -----------css part5 assignment solutions---------- */
+/* Q2 */
+/* .container {
+  height: 50px;
+  width: 900px;
+  background-color: pink;
+  border: 2px solid skyblue;
+  border-radius: 5px;
+  font-size: 24px;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.inner {
+  height: 50px;
+  width: 80px;
+} */
+
+/* Q1 */
+
+/* .container {
+  display: flex;
+  flex-wrap: wrap;
+  height: 400px;
+  width: 400px;
+  justify-content: space-evenly;
+  align-items: center;
+
+  border: 2px solid rgb(13, 164, 224);
+  border-radius: 5px;
+  font-size: 50px;
+  text-align: center;
+}
+
+.inner {
+  height: 100px;
+  width: 100px;
+  border: 2px solid black;
+  border-radius: 5px;
+  background-color: gray;
+} */
+
+/* --------css part6 assignment------- */
+/* .outer {
+  display: grid;
+  height: 100vh;
+  grid-template-rows: repeat(12, 1fr);
+  grid-template-columns: repeat(12, 1fr);
+  grid-gap: 10px;
+}
+
+#header {
+  background-color: pink;
+
+  grid-row: 1 / span 1;
+  grid-column: 1 / span 12;
+}
+
+#sidebar {
+  background-color: pink;
+
+  grid-row: 2 / span 10;
+  grid-column: 1 / span 3;
+}
+
+#navigation {
+  background-color: pink;
+
+  grid-row: 2 / span 1;
+  grid-column: 4 / span 6;
+}
+
+#ads {
+  background-color: pink;
+
+  grid-row: 2 / span 10;
+  grid-column: 10 / span 3;
+}
+
+#main {
+  background-color: pink;
+
+  grid-row: 3 / span 9;
+  grid-column: 4 / span 6;
+}
+
+#footer {
+  background-color: pink;
+
+  grid-row: 12 / span 1;
+  grid-column: 1 / span 12;
+}
+
+@media (max-width: 720px) {
+  #header {
+    background-color: pink;
+
+    grid-row: 1 / span 1;
+    grid-column: 1 / span 12;
+  }
+
+  #sidebar {
+    background-color: pink;
+
+    grid-row: 3 / span 9;
+    grid-column: 1 / span 3;
+  }
+
+  #navigation {
+    background-color: pink;
+
+    grid-row: 2 / span 1;
+    grid-column: 1 / span 12;
+  }
+
+  #ads {
+    background-color: pink;
+
+    grid-row: 12 / span 1;
+    grid-column: 1 / span 3;
+  }
+
+  #main {
+    background-color: pink;
+
+    grid-row: 3 / span 9;
+    grid-column: 4 / span 9;
+  }
+
+  #footer {
+    background-color: pink;
+
+    grid-row: 12 / span 1;
+    grid-column: 4 / span 9;
+  }
+} */
+
+/* styling pet adopt page */
+
+/* .card {
+  width: 400px;
+  border: 2px solid black;
+  border-radius: 25px;
+  padding: 10px;
+  margin: 10px;
+}
+
+span {
+  color: #9d6f24;
+}
+img {
+  width: 100%;
+  border-radius: 25px;
+}
+
+h2 {
+  color: red;
+} */
+/* h3 {
+  text-align: left;
+} */
+
+/* h4 {
+  text-align: right;
+  color: #3c783e;
+}
+
+#pets {
+  display: flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+} */
+
+/* @media (max-width: 375px) {
+  #pets {
+    flex-wrap: wrap;
+  }
+} */
+
+/* --------z-index----------- */
+div {
+  width: 100px;
+  height: 100px;
+  box-sizing: border-box;
+  margin: 10px;
+}
+
+.one {
+  background-color: gray;
+  position: relative;
+  top: 40px;
+  z-index: 0;
+}
+
+.two {
+  background-color: red;
+  position: absolute;
+  top: 20px;
+}
+
+.three {
+  background-color: blue;
 }
