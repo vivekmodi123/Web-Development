@@ -4,10 +4,35 @@ const users = require("./routes/user.js");
 const posts = require("./routes/post.js");
 const session = require("express-session"); //express-session
 
-app.use(session({ secret: "mysupersecretstring" }));
+const sessionOptions = {
+  secret: "mysupersecretstring",
+  resave: false,
+  saveUninitialized: true,
+};
+app.use(session(sessionOptions));
 
-app.get("/test", (req, res) => {
-  res.send("test successful!");
+// app.get("/test", (req, res) => {//if a user opens multiple tabs in the browser requesting the same route, it is counted as a single session. That is why opening multiple tabs keeps you signed in if have done it on one tab of them.
+//   res.send("test successful!");
+// });
+
+// app.get("/reqcount", (req, res) => {
+//   if (req.session.count)
+//     req.session.count++; //it counts the number of the requests(refresh of tab) made b/w server and client in a single session
+//   else req.session.count = 1;
+
+//   res.send(`You sent a request ${req.session.count} times.`);
+// });
+
+app.get("/register", (req, res) => {
+  let { name = "anonymous" } = req.query; //if a request is made to localhost:3000/register?name=krish, name=krish is shown.
+  // console.log(req.session);//req.session is an object.
+  req.session.name = name; //we're adding the key 'name' to the session object.
+  console.log(req.session.name);
+  res.send(name);
+});
+
+app.get("/hello", (req, res) => {
+  res.send(`hello,${req.session.name}`); //this 'name' is used after requesting /register route first and then /hello route beacause it is the same session.
 });
 
 app.listen(3000, () => {

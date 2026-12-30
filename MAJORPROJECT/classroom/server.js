@@ -4,7 +4,7 @@ const users = require("./routes/user.js");
 const posts = require("./routes/post.js");
 const cookieParser = require("cookie-parser"); //for sending
 
-app.use(cookieParser("secretcode"));
+app.use(cookieParser("secretcode")); // a secret code is used to sign the cookies.
 
 //sending signed cookies
 app.get("/getsignedcookie", (req, res) => {
@@ -14,7 +14,7 @@ app.get("/getsignedcookie", (req, res) => {
 
 //verifying signed cookies
 app.get("/verify", (req, res) => {
-  console.log(req.signedCookies); //for ununsigned cookies
+  console.log(req.signedCookies); //for signed cookies
   // console.log(req.cookies); //for unsigned cookies
   // res.send(req.signedCookies);
   res.send("checking for signed cookies.");
@@ -29,7 +29,7 @@ app.get("/getcookies", (req, res) => {
 });
 
 app.get("/greet", (req, res) => {
-  let { name = "anonymous" } = req.cookies; //cookie parser is required for extracting the values from req.cookies. this line shows that if a name-value pair is already stored as cookies, then the variable is given that name.
+  let { name = "anonymous" } = req.cookies; //cookie parser is required for extracting the values from req.cookies. this line shows that if a name-value pair is already stored as cookies, then the variable name accesses the value.
   res.send(`Hi, I'm ${name}.`);
 });
 app.get("/", (req, res) => {
