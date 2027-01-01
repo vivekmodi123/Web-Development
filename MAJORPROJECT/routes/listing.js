@@ -69,6 +69,7 @@ router.post(
     // }
 
     await newListing.save();
+    req.flash("success", "New Listing Crrated!");
     res.redirect("/listings");
     // let listing = req.body.listing; //for we have title,description,etc. as keys of the object listing
     // new Listing(listing);
